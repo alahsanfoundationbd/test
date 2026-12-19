@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="19.1801" height="19.1801" viewBox="0 0 19.1801 19.1801" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Stack">
+<g clip-path="url(#clip0_0_4)">
+<rect id="Stack_2" width="19.1801" height="19.1801" fill="#012169"/>
+<path id="Stack_3" d="M0 0L19.1801 19.1801M19.1801 0L0 19.1801" stroke="white" stroke-width="3.83602"/>
+<path id="Stack_4" d="M0 0L19.1801 19.1801M19.1801 0L0 19.1801" stroke="#C8102E" stroke-width="1.34261"/>
+<path id="Stack_5" d="M9.59004 0V19.1801M0 9.59004H19.1801" stroke="white" stroke-width="6.13762"/>
+<path id="Stack_6" d="M9.59004 0V19.1801M0 9.59004H19.1801" stroke="#C8102E" stroke-width="3.64421"/>
+</g>
+<rect x="0.295078" y="0.295078" width="18.5899" height="18.5899" rx="9.29496" stroke="black" stroke-opacity="0.1" stroke-width="0.590156"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="19.1801" height="19.1801" rx="9.59004" fill="white"/>
+</clipPath>
+</defs>
+</svg>
